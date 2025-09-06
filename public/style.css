@@ -1,0 +1,42 @@
+body{
+    background-color: black;
+}
+
+h1{
+    color: white;
+    margin-top: 2%;
+}
+
+#formularioFacturacion{
+    background: white;
+    border-radius: 16px;
+    border: none;
+}
+
+label.form-label{
+    color: black;
+    font-weight: 500;
+}
+
+button.btn-success{
+    border: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#resultadoFactura{
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    color:#212529;
+}
+
+#resultadoFactura h2{
+    color: #198754;
+    font-weight: bold;
+
+}
+
+#resultadoFactura ul{
+    color: #198754;
+}
